@@ -1,0 +1,4 @@
+<network-security-config>
+    <!-- App code still gates HTTP to localhost and Tailscale; this enables those cleartext dev/private-link cases. -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

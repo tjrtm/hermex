@@ -110,6 +110,7 @@ The app is developed and tested against the `hermes-webui` commit pinned in [`UP
 ## Documentation map
 
 - [`PROJECT_SPEC.md`](PROJECT_SPEC.md): source of truth for product scope, API behavior, dependencies, and architecture decisions.
+- [`ANDROID_PORT.md`](ANDROID_PORT.md): Android port target, feature parity sequence, and Swift-to-Android mapping.
 - [`PROJECT_INTENT.md`](PROJECT_INTENT.md): short orientation; useful for product tradeoffs, not implementation details.
 - [`DEVELOPMENT.md`](DEVELOPMENT.md): local development workflow, server setup notes, and the maintainer release runbook.
 - [`TESTFLIGHT.md`](TESTFLIGHT.md): maintainer-only TestFlight/App Store Connect operations.
